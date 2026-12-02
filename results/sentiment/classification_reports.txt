@@ -1,0 +1,53 @@
+=== K-Means (mapping: manual annotation) ===
+              precision    recall  f1-score   support
+
+    negative       0.02      0.02      0.02        57
+     neutral       0.46      0.63      0.53        98
+    positive       0.54      0.45      0.49       143
+
+    accuracy                           0.43       298
+   macro avg       0.34      0.37      0.35       298
+weighted avg       0.41      0.43      0.42       298
+
+confusion matrix (rows = manual, cols = predicted):
+kmeans_sentiment  negative  neutral  positive
+manual_sentiment                             
+negative                 1       35        21
+neutral                  2       62        34
+positive                39       39        65
+
+=== K-Medoids (mapping: manual annotation) ===
+              precision    recall  f1-score   support
+
+    negative       0.16      0.23      0.19        57
+     neutral       0.46      0.62      0.53        98
+    positive       0.72      0.43      0.54       143
+
+    accuracy                           0.45       298
+   macro avg       0.45      0.43      0.42       298
+weighted avg       0.53      0.45      0.47       298
+
+confusion matrix (rows = manual, cols = predicted):
+kmedoids_sentiment  negative  neutral  positive
+manual_sentiment                               
+negative                  13       34        10
+neutral                   23       61        14
+positive                  43       39        61
+
+=== Agglomerative (Ward) (mapping: manual annotation) ===
+              precision    recall  f1-score   support
+
+    negative       0.32      0.11      0.16        57
+     neutral       0.45      0.64      0.53        98
+    positive       0.71      0.69      0.70       143
+
+    accuracy                           0.56       298
+   macro avg       0.49      0.48      0.46       298
+weighted avg       0.55      0.56      0.54       298
+
+confusion matrix (rows = manual, cols = predicted):
+agglomerative_sentiment  negative  neutral  positive
+manual_sentiment                                    
+negative                        6       36        15
+neutral                         9       63        26
+positive                        4       40        99

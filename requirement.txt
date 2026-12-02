@@ -1,0 +1,13 @@
+google-api-python-client
+pandas
+numpy 
+scikit-learn 
+nltk 
+emoji 
+joblib
+sentence-transformer
+umap-learn
+kmedoids
+sentence_transformers
+wordcloud
+umap
